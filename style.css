@@ -85,6 +85,7 @@ h1{
 /* section nav */
 .sections{border-block:1px solid var(--rule);background:var(--paper);position:sticky;top:0;z-index:5}
 .sections .wrap{display:flex;gap:1.6rem;flex-wrap:wrap;padding-block:.75rem;font-size:.8rem;letter-spacing:.06em;text-transform:uppercase}
+.sections a{display:inline-flex;align-items:center;min-height:24px}
 .sections a{text-decoration:none;color:var(--muted)}
 .sections a:hover{color:var(--ink)}
 
@@ -102,7 +103,7 @@ h1{
 
 /* filters */
 .filters{display:flex;flex-wrap:wrap;align-items:center;gap:.45rem;margin:0 0 clamp(1.8rem,4vw,2.6rem)}
-.filters button{
+.filters button{display:inline-flex;align-items:center;min-height:24px;
   font-family:var(--mono);font-size:.76rem;letter-spacing:.03em;
   color:var(--muted);background:transparent;
   border:1px solid var(--rule);border-radius:999px;
